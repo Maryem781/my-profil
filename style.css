@@ -1,0 +1,14 @@
+body {
+	background: pink;
+	color :rgb(30, 30, 30 / );
+	font-family: courier;
+
+}
+h1{
+	color: black;
+	font-family: helvetica;
+	font-weight: 800;
+	letter-spacing: 10px;
+	font-size: 32px;
+	text-transform: uppercase;
+}
